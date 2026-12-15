@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FastBite — Menu Makanan Cepat Saji</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header class="header">
+    <a href="/" class="logo">Fast<span>Bite</span></a>
+    <form id="search-form" class="search" role="search">
+      <input id="search-input" type="search" placeholder="Cari menu… (mis. burger)" autocomplete="off" />
+      <button type="submit">Cari</button>
+    </form>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Lapar? Pilih menu favoritmu.</h1>
+      <p>Burger, pizza, ayam goreng, sampai dessert — semua resepnya ada di sini.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <nav id="categories" class="chips" aria-label="Kategori menu"></nav>
+
+    <div class="toolbar">
+      <h2 id="page-title">Semua Menu</h2>
+      <span id="count" class="count"></span>
+    </div>
+
+    <section id="menu-list" class="grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">Data dari <a href="https://www.themealdb.com" target="_blank" rel="noopener">TheMealDB API</a> · Harga hanya contoh</footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
